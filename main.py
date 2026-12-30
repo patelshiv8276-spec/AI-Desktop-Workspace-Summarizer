@@ -10,7 +10,6 @@ load_dotenv()
 
 ctk.set_appearance_mode("Dark")
 
-
 class FuturisticAIAssistant(ctk.CTk):
 
     def __init__(self):
